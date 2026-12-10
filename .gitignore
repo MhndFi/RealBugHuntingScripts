@@ -1,0 +1,3 @@
+# Runtime output from free-check (reports, tokens, raw responses).
+# Customer runs stay here and out of git. Delete this directory when a job is done.
+free-check-out/
